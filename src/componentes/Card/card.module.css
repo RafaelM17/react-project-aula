@@ -1,0 +1,27 @@
+.container{
+    width: 1000px;
+    height: 1000px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    margin: 16px;
+    
+}
+
+.capa {
+ width: 100%;
+
+}
+
+.container h2 .favoritar {
+    font-size: 1.5em;
+    cursor: pointer;
+    position: absolute;
+    top: -16px;
+    
+
+}
+.favoritar:hover {
+    color: red;
+}

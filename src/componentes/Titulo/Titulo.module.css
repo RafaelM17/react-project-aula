@@ -1,0 +1,15 @@
+.titulo{
+    color:rgb(255, 255, 255);
+    border: 1px solid black;
+    background: rebeccapurple;
+    padding: 15px;
+    margin: 35px;
+    width: 450px;
+    position: relative;
+    left: 950px;
+    font-size: 15px;
+    border-radius: 10px;   
+    border:none;
+    box-shadow: 0px 5px 15px rgb(151, 150, 150);
+}
+

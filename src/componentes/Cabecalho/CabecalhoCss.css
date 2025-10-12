@@ -1,0 +1,54 @@
+body{
+  padding:0;
+}
+.cabealho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rebeccapurple;
+
+
+
+}
+header{
+  background-color: rebeccapurple;
+  top: 50px;
+  width: 100%;
+  height: 150px;
+  margin-top: -50px;
+}
+
+a{
+  position: relative;
+ 
+  top: -80px;
+}
+
+.cabealho img {
+  height: 40px;
+
+}
+
+.link {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+  transition: color 0.2s;
+  
+}
+
+.link:hover {
+  color: #ff9800;
+}
+.logo {
+ position: relative;
+  width: 142px;
+  height: auto;
+  top: 80px;
+  margin-top: auto;
+  margin-left: 0;
+  left: -730px;
+  padding: 0;
+   filter: brightness(0) invert(1);
+}
